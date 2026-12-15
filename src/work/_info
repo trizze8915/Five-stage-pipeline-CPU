@@ -1,0 +1,573 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/user/Desktop/final project plan 2
+vadd32
+Z1 !s110 1592824960
+!i10b 1
+!s100 9OkJeTFmB378]WLhUHaCP1
+I[TCC[J<hEX@ePnR[8OS:f1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1592793272
+8C:/Users/user/Desktop/final project plan 2/add32.v
+FC:/Users/user/Desktop/final project plan 2/add32.v
+L0 3
+Z3 OP;L;10.4a;61
+r1
+!s85 0
+31
+Z4 !s108 1592824960.000000
+!s107 C:/Users/user/Desktop/final project plan 2/add32.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/add32.v|
+!s101 -O0
+!i113 1
+Z5 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact -O0
+vALU
+R1
+!i10b 1
+!s100 X[538UiLf;=8^PUmiO`e?1
+INEI8DboDkN;57TLHSJ3Pc3
+R2
+R0
+w1592725635
+8C:/Users/user/Desktop/final project plan 2/ALU.v
+FC:/Users/user/Desktop/final project plan 2/ALU.v
+L0 2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/Users/user/Desktop/final project plan 2/ALU.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/ALU.v|
+!s101 -O0
+!i113 1
+R5
+n@a@l@u
+vALU_1bit
+Z6 !s110 1592824961
+!i10b 1
+!s100 k44FN0MVCCa=`]`EBM3nj3
+Im6UE9016Doj]cNGR;QUoU2
+R2
+R0
+w1591161216
+8C:/Users/user/Desktop/final project plan 2/ALU_1bit.v
+FC:/Users/user/Desktop/final project plan 2/ALU_1bit.v
+L0 2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/Users/user/Desktop/final project plan 2/ALU_1bit.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/ALU_1bit.v|
+!s101 -O0
+!i113 1
+R5
+n@a@l@u_1bit
+vALU_bit32
+R6
+!i10b 1
+!s100 _8`lm7?QHh`c3LdQQaj;22
+IDbgCkgK8aKCYTmQ;BiU7M0
+R2
+R0
+w1591161246
+8C:/Users/user/Desktop/final project plan 2/ALU_bit32.v
+FC:/Users/user/Desktop/final project plan 2/ALU_bit32.v
+L0 2
+R3
+r1
+!s85 0
+31
+Z7 !s108 1592824961.000000
+!s107 C:/Users/user/Desktop/final project plan 2/ALU_bit32.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/ALU_bit32.v|
+!s101 -O0
+!i113 1
+R5
+n@a@l@u_bit32
+valu_ctl
+R6
+!i10b 1
+!s100 8c[QGC4_lo5YS7PgBiYZG2
+I>[;2bF^lRT[kPGB>Ba7eG0
+R2
+R0
+w1592793195
+8C:/Users/user/Desktop/final project plan 2/alu_ctl.v
+FC:/Users/user/Desktop/final project plan 2/alu_ctl.v
+L0 3
+R3
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/user/Desktop/final project plan 2/alu_ctl.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/alu_ctl.v|
+!s101 -O0
+!i113 1
+R5
+vALUControl
+R6
+!i10b 1
+!s100 o?ZF<K>mQ7H=m<6:<^iHV2
+IP:Zo8B8][ACS;]DUG995<2
+R2
+R0
+w1592818452
+8C:/Users/user/Desktop/final project plan 2/ALUControl.v
+FC:/Users/user/Desktop/final project plan 2/ALUControl.v
+L0 2
+R3
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/user/Desktop/final project plan 2/ALUControl.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/ALUControl.v|
+!s101 -O0
+!i113 1
+R5
+n@a@l@u@control
+vcontrol_single
+R6
+!i10b 1
+!s100 ]N`am@nO8zUngdh6Me<_G2
+I6RkYkec@T4HAQb?Bja3C20
+R2
+R0
+w1592813408
+8C:/Users/user/Desktop/final project plan 2/control_single.v
+FC:/Users/user/Desktop/final project plan 2/control_single.v
+L0 2
+R3
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/user/Desktop/final project plan 2/control_single.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/control_single.v|
+!s101 -O0
+!i113 1
+R5
+vDivider
+R6
+!i10b 1
+!s100 W;YJUoM0J416U<VmLIi[M3
+I<BhZ0`7K12k^cmFOVoo7o1
+R2
+R0
+w1591143504
+8C:/Users/user/Desktop/final project plan 2/Divider.v
+FC:/Users/user/Desktop/final project plan 2/Divider.v
+L0 2
+R3
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/user/Desktop/final project plan 2/Divider.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/Divider.v|
+!s101 -O0
+!i113 1
+R5
+n@divider
+vExMem
+R6
+!i10b 1
+!s100 T>3HzJC_N=I4:>FM;Ic@C2
+IPkUUjUS7COR2^]kb]f8P72
+R2
+R0
+Z8 w1592800881
+8C:/Users/user/Desktop/final project plan 2/ExMem.v
+FC:/Users/user/Desktop/final project plan 2/ExMem.v
+L0 2
+R3
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/user/Desktop/final project plan 2/ExMem.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/ExMem.v|
+!s101 -O0
+!i113 1
+R5
+n@ex@mem
+vFA
+Z9 !s110 1592824962
+!i10b 1
+!s100 `N3FWi<3i;W7ehA6jV_:h3
+IU4`V5TSNLkYj]_1f_^m:<3
+R2
+R0
+w1591161037
+8C:/Users/user/Desktop/final project plan 2/FA.v
+FC:/Users/user/Desktop/final project plan 2/FA.v
+L0 2
+R3
+r1
+!s85 0
+31
+Z10 !s108 1592824962.000000
+!s107 C:/Users/user/Desktop/final project plan 2/FA.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/FA.v|
+!s101 -O0
+!i113 1
+R5
+n@f@a
+vHiLo
+R9
+!i10b 1
+!s100 zFTYPANBhG0khSNYomVPn0
+I<z>Vn531ON<6nh7N@8>AW0
+R2
+R0
+w1591143459
+8C:/Users/user/Desktop/final project plan 2/HiLo.v
+FC:/Users/user/Desktop/final project plan 2/HiLo.v
+L0 2
+R3
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/user/Desktop/final project plan 2/HiLo.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/HiLo.v|
+!s101 -O0
+!i113 1
+R5
+n@hi@lo
+vHoldpc
+R9
+!i10b 1
+!s100 Z7@3Dc8`[a5]g74BbEOTN0
+I:<7n9:K>8a?Q8O9Gf7o]f2
+R2
+R0
+w1592824888
+8C:/Users/user/Desktop/final project plan 2/Holdpc.v
+FC:/Users/user/Desktop/final project plan 2/Holdpc.v
+L0 2
+R3
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/user/Desktop/final project plan 2/Holdpc.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/Holdpc.v|
+!s101 -O0
+!i113 1
+R5
+n@holdpc
+vIdEx
+R9
+!i10b 1
+!s100 gURJ^YjbUecU9?dRRM4;d0
+I?3=ZDBo>ec^>4X@__ZniY2
+R2
+R0
+R8
+8C:/Users/user/Desktop/final project plan 2/IdEx.v
+FC:/Users/user/Desktop/final project plan 2/IdEx.v
+L0 2
+R3
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/user/Desktop/final project plan 2/IdEx.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/IdEx.v|
+!s101 -O0
+!i113 1
+R5
+n@id@ex
+vIfId
+R9
+!i10b 1
+!s100 SckP6ZJRXA]E6Um55=CjA2
+I6Xl@ie7b[cFVD4hH0<PG@3
+R2
+R0
+w1592807106
+8C:/Users/user/Desktop/final project plan 2/IfId.v
+FC:/Users/user/Desktop/final project plan 2/IfId.v
+L0 2
+R3
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/user/Desktop/final project plan 2/IfId.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/IfId.v|
+!s101 -O0
+!i113 1
+R5
+n@if@id
+vmemory
+R9
+!i10b 1
+!s100 W`Oh:61[S1fEQPoB<:PbG3
+IYzNWYEE]lDR2Fbh^FSn:K0
+R2
+R0
+w1592793246
+8C:/Users/user/Desktop/final project plan 2/memory.v
+FC:/Users/user/Desktop/final project plan 2/memory.v
+L0 2
+R3
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/user/Desktop/final project plan 2/memory.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/memory.v|
+!s101 -O0
+!i113 1
+R5
+vMemWb
+R9
+!i10b 1
+!s100 o76SEcXfiWMH>AzO9eoUD2
+Ic=SHAA6H7H3=JS6;jc@651
+R2
+R0
+w1592800074
+8C:/Users/user/Desktop/final project plan 2/MemWb.v
+FC:/Users/user/Desktop/final project plan 2/MemWb.v
+L0 2
+R3
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/user/Desktop/final project plan 2/MemWb.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/MemWb.v|
+!s101 -O0
+!i113 1
+R5
+n@mem@wb
+vmips_single
+!s110 1592825405
+!i10b 1
+!s100 i2h;5XLnQj=P0aQVETA9G1
+I;BkjE7WmT[nz4kd1U3LNW0
+R2
+R0
+w1592825387
+8C:/Users/user/Desktop/final project plan 2/mips_single.v
+FC:/Users/user/Desktop/final project plan 2/mips_single.v
+L0 2
+R3
+r1
+!s85 0
+31
+!s108 1592825405.000000
+!s107 C:/Users/user/Desktop/final project plan 2/mips_single.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/mips_single.v|
+!s101 -O0
+!i113 1
+R5
+vMUX
+R9
+!i10b 1
+!s100 AZ839^5MJ258DnG2NjIf03
+IS=@OkOaD=GGmnZOoUWUQc1
+R2
+R0
+w1590984618
+8C:/Users/user/Desktop/final project plan 2/MUX.v
+FC:/Users/user/Desktop/final project plan 2/MUX.v
+L0 2
+R3
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/user/Desktop/final project plan 2/MUX.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/MUX.v|
+!s101 -O0
+!i113 1
+R5
+n@m@u@x
+vmux2
+Z11 !s110 1592824963
+!i10b 1
+!s100 RId5]UeI1`LNAV3^9l6mR0
+Inhbb30onRELGN<@2Om@AC1
+R2
+R0
+w1592793282
+8C:/Users/user/Desktop/final project plan 2/mux2.v
+FC:/Users/user/Desktop/final project plan 2/mux2.v
+L0 3
+R3
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/user/Desktop/final project plan 2/mux2.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/mux2.v|
+!s101 -O0
+!i113 1
+R5
+vMUX4to1
+R11
+!i10b 1
+!s100 AS1Td:^Bjagd;QZeF43Cc2
+Igb73LH9dez@ahGR?z^R5m0
+R2
+R0
+w1591161039
+8C:/Users/user/Desktop/final project plan 2/MUX4to1.v
+FC:/Users/user/Desktop/final project plan 2/MUX4to1.v
+L0 2
+R3
+r1
+!s85 0
+31
+Z12 !s108 1592824963.000000
+!s107 C:/Users/user/Desktop/final project plan 2/MUX4to1.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/MUX4to1.v|
+!s101 -O0
+!i113 1
+R5
+n@m@u@x4to1
+vreg32
+R11
+!i10b 1
+!s100 [MLXf;IWOUS8d]GMZ5:E`1
+IeN?M_Le9C^f7RdA2;HdNP2
+R2
+R0
+w1592793252
+8C:/Users/user/Desktop/final project plan 2/reg32.v
+FC:/Users/user/Desktop/final project plan 2/reg32.v
+L0 2
+R3
+r1
+!s85 0
+31
+R12
+!s107 C:/Users/user/Desktop/final project plan 2/reg32.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/reg32.v|
+!s101 -O0
+!i113 1
+R5
+vreg_file
+R11
+!i10b 1
+!s100 VL8GNlAhdY7^R9k?PJ];63
+IIkeVK2Vm@dK^AUQA29m9U0
+R2
+R0
+w1592793211
+8C:/Users/user/Desktop/final project plan 2/reg_file.v
+FC:/Users/user/Desktop/final project plan 2/reg_file.v
+L0 2
+R3
+r1
+!s85 0
+31
+R12
+!s107 C:/Users/user/Desktop/final project plan 2/reg_file.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/reg_file.v|
+!s101 -O0
+!i113 1
+R5
+vShifter
+R11
+!i10b 1
+!s100 JmFeANIeiPPgK3LVH<E2G1
+Ik1`TjNANdRneSW=J7WENd0
+R2
+R0
+w1591162258
+8C:/Users/user/Desktop/final project plan 2/Shifter.v
+FC:/Users/user/Desktop/final project plan 2/Shifter.v
+L0 2
+R3
+r1
+!s85 0
+31
+R12
+!s107 C:/Users/user/Desktop/final project plan 2/Shifter.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/Shifter.v|
+!s101 -O0
+!i113 1
+R5
+n@shifter
+vsign_extend
+R11
+!i10b 1
+!s100 Jh<nBgSmSV;TTod4FUmA03
+I2>8n6dUS<]hiK?DLj_D@52
+R2
+R0
+w1592793258
+8C:/Users/user/Desktop/final project plan 2/sign extend.v
+FC:/Users/user/Desktop/final project plan 2/sign extend.v
+L0 2
+R3
+r1
+!s85 0
+31
+R12
+!s107 C:/Users/user/Desktop/final project plan 2/sign extend.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/sign extend.v|
+!s101 -O0
+!i113 1
+R5
+vtb_SingleCycle
+Z13 !s110 1592824964
+!i10b 1
+!s100 3b[<EdRPejZo@[SFalz1k3
+I?fgM[Ke1hQ_LWFaXG;]A72
+R2
+R0
+w1592793168
+8C:/Users/user/Desktop/final project plan 2/tb_SingleCycle.v
+FC:/Users/user/Desktop/final project plan 2/tb_SingleCycle.v
+L0 2
+R3
+r1
+!s85 0
+31
+R12
+!s107 C:/Users/user/Desktop/final project plan 2/tb_SingleCycle.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/tb_SingleCycle.v|
+!s101 -O0
+!i113 1
+R5
+ntb_@single@cycle
+vTotalALU
+R13
+!i10b 1
+!s100 Lj=?UVB?5XFZGn>oUFfBh2
+I0fhgN28l4L:NgN@^3DBW@1
+R2
+R0
+w1592818654
+8C:/Users/user/Desktop/final project plan 2/TotalALU.v
+FC:/Users/user/Desktop/final project plan 2/TotalALU.v
+L0 2
+R3
+r1
+!s85 0
+31
+!s108 1592824964.000000
+!s107 C:/Users/user/Desktop/final project plan 2/TotalALU.v|
+!s90 -reportprogress|300|-work|work|C:/Users/user/Desktop/final project plan 2/TotalALU.v|
+!s101 -O0
+!i113 1
+R5
+n@total@a@l@u
