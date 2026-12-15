@@ -66,7 +66,4 @@ CPU 分成五個階段，階段之間用四組管線暫存器隔開：
 - **管線切割**：從 Single Cycle 改成 Pipeline 後，每組管線暫存器都有很多輸入和輸出，很容易接錯線，除錯花了很多時間。
 - **Hazard**：測試程式中 `lw` 的下一道指令就是 `beq`，會發生資料相依的 hazard，必須處理 timing 的問題。
 
-## Architecture
-<p align="center">
-  <img src="images/architecture.png" width="700">
-</p>
+
