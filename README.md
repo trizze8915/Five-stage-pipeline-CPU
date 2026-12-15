@@ -1,5 +1,4 @@
-# Five-stage-pipeline-CPU
-Simple MIPS pipeline CPU
+
 # Pipelined MIPS-Lite CPU
 
 使用 **Verilog** 設計的 **五級管線（5-stage Pipeline）MIPS-Lite CPU**。以期中專題自己設計的 32-bit ALU 為基礎，參考課堂上的 Single Cycle CPU 與 Pipelined Datapath，把 CPU 切成五個管線階段，並用 ModelSim 模擬驗證。
