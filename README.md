@@ -12,7 +12,7 @@
 ## 架構圖
 
 <p align="center">
-  <img src="architecture.png" width="800">
+  <img src="fig/architecture.png" width="800">
 </p>
 
 CPU 分成五個階段，階段之間用四組管線暫存器隔開：
